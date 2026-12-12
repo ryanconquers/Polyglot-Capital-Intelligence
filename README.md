@@ -2,19 +2,19 @@ Here's a **complete, professional README** for your PCIS project — ready to co
 
 ---
 
-# 🏦 Polyglot Capital Intelligence System (PCIS)
+# Polyglot Capital Intelligence System (PCIS)
 
 > A full-stack DBMS for private capital and venture analytics — tracking investments, LP commitments, deal pipelines, exits, and valuations.
 
 ---
 
-## 📌 Overview
+## Overview
 
 PCIS is a comprehensive database management system designed for venture capital firms and private equity funds. It provides end-to-end visibility across the entire investment lifecycle, from deal sourcing and LP commitments to valuation tracking and exit analysis.
 
 ---
 
-## 🎯 Business Problem Solved
+## Business Problem Solved
 
 Private capital firms struggle with:
 - Tracking investments across multiple ventures and portfolio companies
@@ -26,7 +26,7 @@ Private capital firms struggle with:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|------------|
@@ -38,7 +38,7 @@ Private capital firms struggle with:
 
 ---
 
-## 📊 Database Design
+## Database Design
 
 ### 23 Tables organized into domains:
 
@@ -53,16 +53,16 @@ Private capital firms struggle with:
 | **Audit** | audit_log |
 
 ### Key Features:
-- ✅ 3NF Normalization
-- ✅ Foreign key constraints
-- ✅ Indexes on frequently queried columns
-- ✅ Stored procedures
-- ✅ Triggers for audit logging
-- ✅ Views for performance summaries
+- 3NF Normalization
+- Foreign key constraints
+- Indexes on frequently queried columns
+- Stored procedures
+- Triggers for audit logging
+- Views for performance summaries
 
 ---
 
-## 📈 40+ Analytical Queries
+## 40+ Analytical Queries
 
 | Category | What It Answers |
 |----------|-----------------|
@@ -77,7 +77,7 @@ Private capital firms struggle with:
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -149,7 +149,7 @@ http://localhost:5173
 
 ---
 
-## 🔌 API Endpoints
+## API Endpoints
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -166,7 +166,7 @@ http://localhost:5173
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 pcis/
@@ -190,7 +190,7 @@ pcis/
 
 ---
 
-## 👥 User Roles
+## User Roles
 
 | Role | Access |
 |------|--------|
@@ -200,17 +200,17 @@ pcis/
 
 ---
 
-## 🔐 Security Features
+## Security Features
 
-- ✅ Password hashing (bcrypt)
-- ✅ JWT-based authentication
-- ✅ Prepared statements (SQL injection protection)
-- ✅ Input validation
-- ✅ Audit logging for critical tables
+-  Password hashing (bcrypt)
+-  JWT-based authentication
+-  Prepared statements (SQL injection protection)
+-  Input validation
+-  Audit logging for critical tables
 
 ---
 
-## 🧠 Sample Queries
+## Sample Queries
 
 ```sql
 -- Get top 5 ventures by NAV
@@ -232,7 +232,7 @@ JOIN limited_partner lp ON c.lp_id = lp.lp_id
 GROUP BY lp.lp_name;
 ```
 
-## 🧪 Future Enhancements
+## Future Enhancements
 
 - [ ] IRR and DPI/TVPI calculations
 - [ ] Real-time data sync with external APIs
@@ -243,7 +243,7 @@ GROUP BY lp.lp_name;
 
 ---
 
-## 🙋‍♂️ Author
+## Author
 
 **Your Name**
 - GitHub: ryanconquers (https://github.com/ryanconquers/Polyglot-Capital-Intelligence/edit/main/README.md)
@@ -251,13 +251,13 @@ GROUP BY lp.lp_name;
 
 ---
 
-## 📝 License
+## License
 
 MIT License — free for academic and commercial use.
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - DBMS course instructor: Dr.Asha Rawat
 - Open-source contributors (Express, React, MySQL)
@@ -266,6 +266,3 @@ MIT License — free for academic and commercial use.
 
 **Built with ❤️ for private capital intelligence**
 
----
-
-Want me to add a **table of contents**, **badges** (build passing, license, etc.), or **deployment instructions** (Render/Vercel)?
